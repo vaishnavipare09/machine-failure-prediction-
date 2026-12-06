@@ -4,3 +4,4 @@ numpy
 matplotlib
 scikit-learn
 joblib
+matplotlib==3.10.8
